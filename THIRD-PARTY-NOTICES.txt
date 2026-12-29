@@ -1,0 +1,25 @@
+Remove Watermark uses the following free software. Thank you to its authors.
+
+LaMa (image inpainting model), Apache License 2.0
+  https://github.com/advimman/lama
+  Converted to ONNX for this program.
+Real-ESRGAN (upscaling models), BSD 3-Clause License, Copyright (c) 2021 Xintao Wang
+  https://github.com/xinntao/Real-ESRGAN
+  Converted to ONNX for this program.
+FFmpeg with x264, GNU General Public License version 3 or later
+  Separate programs in _internal\ffmpeg, started by this program. License: _internal\ffmpeg\LICENSE.txt
+  Build: FFmpeg n9.1-69-g8cae55430e, https://github.com/BtbN/FFmpeg-Builds
+  Source code: https://github.com/FFmpeg/FFmpeg/tree/8cae55430e and https://code.videolan.org/videolan/x264
+Noto Sans Khmer, SIL Open Font License 1.1, Copyright 2022 The Noto Project Authors
+  https://github.com/notofonts/khmer
+ONNX Runtime with DirectML, MIT License, Copyright (c) Microsoft Corporation
+  https://github.com/microsoft/onnxruntime
+OpenCV, Apache License 2.0, https://opencv.org
+NumPy, BSD 3-Clause License, https://numpy.org
+Pillow, MIT-CMU License, https://python-pillow.org
+FastAPI, MIT License; Starlette and Uvicorn, BSD 3-Clause License
+pywebview, BSD 3-Clause License; Python.NET, MIT License
+Python, PSF License, https://www.python.org
+PyInstaller bootloader, GPL 2.0 with exception for bundled programs
+
+Full license texts are available at the addresses above.
